@@ -33,3 +33,8 @@ References
 - Android Developers. (n.d.). Build your first Android app. https://developer.android.com/get-started/overview
 - GitHub Docs. (n.d.). About READMEs. https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes
 - GitHub Docs. (n.d.). About wikis. https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis
+
+
+## APK Download QR Code
+
+<img width="1127" height="1127" alt="qr-code" src="https://github.com/user-attachments/assets/f44f922e-47ad-4a6b-a539-0c9206205823" />
